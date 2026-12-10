@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#edf4ff"><title>Operação Cliques | BBZ</title>
+<style>
+:root{--navy:#253659;--blue:#4776c7;--pale:#edf4ff;--line:#d8e4f5;--muted:#687b9c;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--pale);color:var(--navy);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{max-width:1160px;margin:auto;padding:30px 22px 18px;display:flex;align-items:flex-start;justify-content:space-between;gap:18px}
+h1{font-size:clamp(25px,4vw,36px);margin:0 0 8px;letter-spacing:-.7px}header p{margin:0;color:var(--muted);font-size:14px}.pill{background:#dceaff;color:#31568e;border-radius:999px;padding:8px 13px;font-size:12px;white-space:nowrap}
+main{max-width:1160px;margin:auto;padding:8px 22px 48px}
+.progress{height:7px;border-radius:20px;background:#dce7f6;overflow:hidden;margin:8px 0 28px}.progress span{display:block;width:16.66%;height:100%;background:#648bd0;border-radius:20px}
+.phase{margin:28px 0 34px}.phase-head{display:flex;align-items:center;gap:11px;margin-bottom:15px;font-size:13px;color:#53698e}.num{border:1px solid #c9d9f0;border-radius:6px;padding:5px 8px;font-weight:700;color:#3d5c91;font-size:12px}.phase-title{font-weight:650;color:var(--navy)}.phase-sub{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;min-height:202px;display:flex;flex-direction:column;box-shadow:0 3px 12px rgba(42,74,125,.035)}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.emoji{width:48px;height:48px;display:grid;place-items:center;background:#edf4ff;border-radius:13px;font-size:25px}.points{font-size:12px;font-weight:750;color:#334d78}.card h3{font-size:16px;margin:0 0 8px;letter-spacing:-.2px}.card p{font-size:13px;line-height:1.55;color:var(--muted);margin:0 0 18px}.action{margin-top:auto;border:1px solid #c8d8f0;border-radius:10px;padding:11px 12px;text-align:center;font-size:12px;font-weight:650;color:#526b93;background:#fff}.done{background:#f0f5fc;color:#7d8ca5;border-color:#e1e9f5}.locked{background:#e9f0fa}.locked .action{background:#edf3fb;color:#8797b1;border-color:#dce6f3}
+.notice{background:#fff;border:1px solid #d7e3f4;border-radius:14px;padding:17px 19px;color:#607494;font-size:13px;line-height:1.6;margin-top:32px}
+@media(max-width:760px){header{padding:23px 16px 14px}main{padding:8px 16px 36px}.cards{grid-template-columns:1fr;gap:12px}.card{min-height:0;padding:18px}.phase{margin:24px 0 29px}.phase-head{align-items:flex-start;flex-wrap:wrap}.pill{font-size:11px}}
+</style></head>
+<body>
+<header><div><h1>Seu próximo clique começa aqui. 📸</h1><p>Escolha uma missão. Envie seu clique. Desbloqueie a próxima fase.</p></div><span class="pill">✦ Prévia de layout</span></header>
+<main><div class="progress"><span></span></div>
+<section class="phase"><div class="phase-head"><span class="num">01</span><span class="phase-title">Aquecimento</span><span class="phase-sub">· seu ponto de partida</span></div><div class="cards">
+<article class="card"><div class="card-top"><span class="emoji">😎</span><span class="points">+10 pts</span></div><h3>Olha o Estilo BBZ!</h3><p>Coloque os óculos BBZ, capriche na pose e registre uma selfie cheia de personalidade!</p><div class="action done">✓ Missão concluída</div></article>
+<article class="card"><div class="card-top"><span class="emoji">🍹</span><span class="points">+10 pts</span></div><h3>Um Brinde a 2026!</h3><p>Escolha seu drink favorito da confra e registre aquele brinde que merece ficar na memória!</p><div class="action done">✓ Missão concluída</div></article>
+<article class="card"><div class="card-top"><span class="emoji">🤝</span><span class="points">+10 pts</span></div><h3>Parceria de Milhões!</h3><p>Sabe aquele colega que salvou seu dia ou fez a diferença em 2026? Encontre essa pessoa e registre essa parceria!</p><div class="action">Registrar meu clique ↗</div></article>
+</div></section>
+<section class="phase"><div class="phase-head"><span class="num">02</span><span class="phase-title">Entrando na missão</span><span class="phase-sub">· libera com 2 missões concluídas</span></div><div class="cards">
+<article class="card"><div class="card-top"><span class="emoji">💙</span><span class="points">+20 pts</span></div><h3>Meu Time, Minha Gente!</h3><p>Reúna pelo menos um colega da sua equipe e tire uma foto para representar o time!</p><div class="action">Registrar meu clique ↗</div></article>
+<article class="card"><div class="card-top"><span class="emoji">🪞</span><span class="points">+20 pts</span></div><h3>Espelho, Espelho Meu!</h3><p>Passou pelo espelho mágico? Tire uma foto da sua foto instantânea e compartilhe esse registro!</p><div class="action">Registrar meu clique ↗</div></article>
+<article class="card"><div class="card-top"><span class="emoji">🎨</span><span class="points">+20 pts</span></div><h3>Combinando sem Combinar!</h3><p>Encontre três pessoas, contando com você ou não, usando uma cor de roupa em comum. Reúna o trio e registre a coincidência!</p><div class="action">Registrar meu clique ↗</div></article>
+</div></section>
+<section class="phase"><div class="phase-head"><span class="num">03</span><span class="phase-title">Subindo o nível</span><span class="phase-sub">· libera com 5 missões concluídas</span></div><div class="cards">
+<article class="card locked"><div class="card-top"><span class="emoji">🔎</span><span class="points">+30 pts</span></div><h3>Clique Misterioso!</h3><p>Vale um momento espontâneo, uma cena engraçada ou algo inesperado! Registre um clique aleatório da nossa confra.</p><div class="action">Complete as missões anteriores</div></article>
+<article class="card locked"><div class="card-top"><span class="emoji">🏡</span><span class="points">+30 pts</span></div><h3>Meu Cantinho Favorito!</h3><p>Qual espaço da confra conquistou você? Tire uma foto do seu lugar preferido e mostre sua escolha!</p><div class="action">Complete as missões anteriores</div></article>
+<article class="card locked"><div class="card-top"><span class="emoji">🏆</span><span class="points">+30 pts</span></div><h3>Torcida BBZ em Ação!</h3><p>Vôlei ou beach tennis? Registre sua equipe favorita em ação durante o 1º Campeonato BBZ!</p><div class="action">Complete as missões anteriores</div></article>
+</div></section>
+<section class="phase"><div class="phase-head"><span class="num">04</span><span class="phase-title">Missões finais</span><span class="phase-sub">· libera com 8 missões concluídas</span></div><div class="cards">
+<article class="card locked"><div class="card-top"><span class="emoji">⭐</span><span class="points">+40 pts</span></div><h3>BBZ em Destaque!</h3><p>Encontre o painel com a logo BBZ e capriche no registro!</p><div class="action">Complete as missões anteriores</div></article>
+<article class="card locked"><div class="card-top"><span class="emoji">🫶</span><span class="points">+40 pts</span></div><h3>Conexões Improváveis!</h3><p>Reúna colegas de áreas diferentes do escritório e registre esse encontro!</p><div class="action">Complete as missões anteriores</div></article>
+<article class="card locked"><div class="card-top"><span class="emoji">📷</span><span class="points">+50 pts</span></div><h3>A Foto que Vai Ficar!</h3><p>Reúna pelo menos cinco pessoas e crie uma lembrança especial da confra.</p><div class="action">Complete as missões anteriores</div></article>
+</div></section>
+<div class="notice"><strong>🛠️ Prévia visual em construção.</strong> Esta página demonstra o visual da Operação Cliques. O cadastro de participantes, envio de fotos, ranking compartilhado e painel administrativo ainda dependem da conexão segura com o banco de dados. Nenhuma foto está sendo enviada ou armazenada por esta prévia.</div>
+</main></body></html>
